@@ -1,0 +1,36 @@
+{
+  "profile_id": "grade2-term1-2026-2027",
+  "expected_page_count": 19,
+  "vocabulary_pages": [3, 4, 5, 12, 13, 14, 15, 16],
+  "page_numbering": "one_based_pdf_pages",
+  "requires_visual_review": true,
+  "courses": [
+    {
+      "course_id": "family-and-friends-2",
+      "name": "Family and Friends 2",
+      "units": [
+        {"unit_id": "ff2-u01", "number": 1, "title": "Our New Things", "source_page": 3},
+        {"unit_id": "ff2-u02", "number": 2, "title": "They're Happy Now!", "source_page": 3},
+        {"unit_id": "ff2-u03", "number": 3, "title": "I Can Ride a Bike!", "source_page": 4},
+        {"unit_id": "ff2-u04", "number": 4, "title": "Have You Got a Milkshake?", "source_page": 4},
+        {"unit_id": "ff2-u05", "number": 5, "title": "We've Got English!", "source_page": 4},
+        {"unit_id": "ff2-u06", "number": 6, "title": "Let's Play After School", "source_page": 5},
+        {"unit_id": "ff2-u07", "number": 7, "title": "Let's Buy Presents!", "source_page": 5}
+      ]
+    },
+    {
+      "course_id": "oxford-discover-2",
+      "name": "Oxford Discover 2",
+      "units": [
+        {"unit_id": "od2-u01", "number": 1, "title": "Amazing Animals", "source_page": 12},
+        {"unit_id": "od2-u02", "number": 2, "title": "Leo and Lily's Adventure", "source_page": 12},
+        {"unit_id": "od2-u03", "number": 3, "title": "What Is Our World Made Of?", "source_page": 13},
+        {"unit_id": "od2-u04", "number": 4, "title": "Let's Make Ice Cream!", "source_page": 14},
+        {"unit_id": "od2-u05", "number": 5, "title": "Then and Now", "source_page": 14},
+        {"unit_id": "od2-u06", "number": 6, "title": "Tell Me a Story, Grandpa!", "source_page": 15},
+        {"unit_id": "od2-u07", "number": 7, "title": "Subtraction", "source_page": 15},
+        {"unit_id": "od2-u08", "number": 8, "title": "The Greedy Monkey, Bandar", "source_page": 16}
+      ]
+    }
+  ]
+}

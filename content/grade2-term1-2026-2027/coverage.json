@@ -1,0 +1,29 @@
+{
+  "approved": 190,
+  "pending": 0,
+  "rejected": 0,
+  "selected_pages": [
+    3,
+    4,
+    5,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "reviewed_pages": [
+    3,
+    4,
+    5,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "pages_without_rows": [],
+  "unit_count": 15,
+  "excluded": [],
+  "notice": "A reviewed row does not prove that every label on its source page was extracted. Visually verify coverage."
+}

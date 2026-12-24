@@ -1,0 +1,5 @@
+import type { Learner, VocabularyItem } from './domain';
+export const demoLearners: Learner[]=[{id:'learner-may',name:'Mây',avatar:'🐰',accent:'en-GB'},{id:'learner-minh',name:'Minh',avatar:'🦊',accent:'en-US'}];
+const rows=[['apple','quả táo','/ˈæp.əl/','/ˈæp.əl/','🍎'],['book','quyển sách','/bʊk/','/bʊk/','📚'],['cat','con mèo','/kæt/','/kæt/','🐈'],['chair','cái ghế','/tʃeə/','/tʃer/','🪑'],['bicycle','xe đạp','/ˈbaɪ.sɪ.kəl/','/ˈbaɪ.sə.kəl/','🚲'],['school bag','cặp sách','/ˈskuːl ˌbæɡ/','/ˈskuːl ˌbæɡ/','🎒'],['pencil','bút chì','/ˈpen.səl/','/ˈpen.səl/','✏️'],['flower','bông hoa','/ˈflaʊ.ə/','/ˈflaʊ.ɚ/','🌻']];
+export const demoItems: VocabularyItem[]=rows.map(([term,meaningVi,ipaUk,ipaUs])=>({id:`demo-${term.replaceAll(' ','-')}`,term,meaningVi,ipaUk,ipaUs,course:'Khám phá quanh em',unit:'Unit 1 · Những người bạn nhỏ',image:`/images/${term.replaceAll(' ','-')}.svg`,acceptedAnswers:[],revision:1,source:'Bộ minh họa tự tạo — không phải nội dung trích từ PDF. IPA tham khảo, cần phụ huynh kiểm tra.'}));
+export const demoEmoji:Record<string,string>=Object.fromEntries(rows.map(([term,,,,emoji])=>[term,emoji]));

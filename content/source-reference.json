@@ -1,0 +1,33 @@
+{
+  "source_document_id": "grade2-term1-2026-2027",
+  "library_file_id": "libfile_f850fff22bd081918783d1aa0f4aed07",
+  "file_name": "KHỐI 2A1.A2 - NỘI DUNG ÔN TẬP CUỐI HỌC KỲ 1 - 2026-2027.pdf",
+  "page_count": 19,
+  "courses": [
+    {
+      "name": "Family and Friends 2",
+      "vocabulary_pages": [
+        3,
+        4,
+        5
+      ],
+      "unit_count": 7
+    },
+    {
+      "name": "Oxford Discover 2",
+      "vocabulary_pages": [
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "unit_count": 8
+    }
+  ],
+  "extraction_status": "complete",
+  "review_status": "word_and_picture_visually_reviewed",
+  "vocabulary_count": 190,
+  "pronunciation_status": "missing_from_pdf",
+  "source_sha256": "37570cca7dd2691d75750dabacd56bd22a868d9c232c3a96d22c8c4bfe9580b2"
+}

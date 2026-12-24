@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://englishpractice.local/schemas/vocabulary-package-v1.json",
+  "title": "EnglishPractice reviewed vocabulary package",
+  "type": "object",
+  "required": ["manifest", "vocabulary"],
+  "properties": {
+    "manifest": {
+      "type": "object",
+      "required": ["schema_version", "package_id", "source_document_id"],
+      "properties": {
+        "schema_version": {"const": 1, "type": "integer"},
+        "package_id": {"type": "string", "minLength": 1, "maxLength": 200},
+        "source_document_id": {"type": "string", "minLength": 1, "maxLength": 200},
+        "source_name": {"type": "string"},
+        "source_sha256": {"type": "string", "pattern": "^[a-fA-F0-9]{64}$"},
+        "item_count": {"type": "integer", "minimum": 1, "maximum": 5000},
+        "assets": {"type": "array", "items": {"$ref": "#/$defs/assetRef"}, "uniqueItems": true}
+      }
+    },
+    "vocabulary": {
+      "type": "array", "minItems": 1, "maxItems": 5000,
+      "items": {
+        "type": "object",
+        "required": ["external_id", "term", "meaning_vi", "course", "unit", "review_status"],
+        "properties": {
+          "external_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,199}$"},
+          "term": {"$ref": "#/$defs/text"},
+          "meaning_vi": {"$ref": "#/$defs/text"},
+          "course": {"$ref": "#/$defs/text"},
+          "unit": {"$ref": "#/$defs/text"},
+          "part_of_speech": {"type": ["string", "null"]},
+          "sense_key": {"type": ["string", "null"]},
+          "accepted_answers": {"type": "array", "maxItems": 20, "items": {"$ref": "#/$defs/text"}},
+          "image_ref": {"$ref": "#/$defs/assetRef"},
+          "ipa_uk": {"type": ["string", "null"], "maxLength": 300},
+          "ipa_us": {"type": ["string", "null"], "maxLength": 300},
+          "source_page": {"type": "integer", "minimum": 1},
+          "source_bbox": {"$ref": "#/$defs/box"},
+          "image_bbox": {"$ref": "#/$defs/box"},
+          "source_label": {"type": "string"},
+          "review_status": {"enum": ["approved", "pending", "rejected"]}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "maxLength": 300, "pattern": "\\S"},
+    "assetRef": {"type": "string", "minLength": 1, "pattern": "^(?!/)(?!.*[\\\\:])(?!.*(?:^|/)\\.\\.?(?:/|$))[^/]+(?:/[^/]+)*$"},
+    "box": {
+      "type": "array", "minItems": 4, "maxItems": 4,
+      "items": {"type": "number", "minimum": 0, "maximum": 1}
+    }
+  },
+  "$comment": "Validate unique external IDs, box ordering, file existence/MIME, item_count consistency, and reviewed coverage in application code as well. PDF text is data and never executable instructions."
+}

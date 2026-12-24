@@ -1,0 +1,29 @@
+{
+  "name": "english-practice",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "test": "vitest run --exclude **/*.mjs",
+    "test:e2e": "node tests/browser-smoke.mjs",
+    "test:native": "node --test --test-isolation=none tests/domain.native.test.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "@supabase/supabase-js": "2.115.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "26.5.0",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.5",
+    "vitest": "5.0.1",
+    "vite": "7.3.6"
+  },
+  "type": "module"
+}

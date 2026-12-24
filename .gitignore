@@ -1,0 +1,17 @@
+node_modules/
+.scratch/
+dist/
+__pycache__/
+*.py[cod]
+.venv/
+.vite/
+tests/tmp*/
+.next/
+dist/
+.npm-cache/
+.env*
+!.env.example
+test-results/
+playwright-report/
+*.tsbuildinfo
+.DS_Store
